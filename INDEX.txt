@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salud Mental Integral para Todos | Jesús María</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="hero">
+    <div class="container">
+      <div class="badge-institucional">
+        [Logo o texto: Municipalidad de Jesús María · Salud Mental Integral]
+      </div>
+      <h1>Salud Mental Integral para Todos</h1>
+      <p class="subtitle">
+        Guía práctica de juego, vínculo y desarrollo para familias con niños y niñas de <strong>0 a 5 años</strong> en Jesús María.
+      </p>
+
+      <!-- Acceso rápido por edad -->
+      <div class="age-selector" id="ageSelector" role="group" aria-label="Seleccionar rango de edad">
+        <button class="age-btn active" data-age="0-11m">0 a 11 meses</button>
+        <button class="age-btn" data-age="1-2a">1 a 2 años</button>
+        <button class="age-btn" data-age="3a">3 años</button>
+        <button class="age-btn" data-age="4-5a">4 a 5 años</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- PESTAÑAS PRINCIPALES (Actividades vs. Hitos) -->
+    <div class="tabs-nav">
+      <button class="tab-btn active" data-tab="actividades">Actividades para jugar</button>
+      <button class="tab-btn" data-tab="hitos">Hitos del desarrollo</button>
+    </div>
+
+    <!-- SECCIÓN 1: BANCO DE ACTIVIDADES -->
+    <section id="tab-actividades" class="tab-content active">
+      <div class="filters-bar">
+        <span class="filter-label">¿Qué área quieres estimular?</span>
+        <div class="area-filters" id="areaFilters">
+          <button class="chip active" data-area="todas">Todas</button>
+          <button class="chip chip-psico" data-area="psicomotricidad">Psicomotricidad</button>
+          <button class="chip chip-lenguaje" data-area="lenguaje">Lenguaje</button>
+          <button class="chip chip-socio" data-area="socioemocional">Socioemocional</button>
+          <button class="chip chip-cog" data-area="cognitivo">Cognitivo</button>
+          <button class="chip chip-auto" data-area="autonomia">Autonomía / Rutinas</button>
+        </div>
+        <button class="btn-surprise" id="btnSurprise">✨ ¡Sorpréndeme con un juego!</button>
+      </div>
+
+      <!-- Contenedor dinámico de tarjetas -->
+      <div class="cards-grid" id="activitiesGrid"></div>
+    </section>
+
+    <!-- SECCIÓN 2: HITOS DEL DESARROLLO -->
+    <section id="tab-hitos" class="tab-content">
+      <div class="info-banner">
+        <strong>Recuerda:</strong> Cada niño y niña se desarrolla a su propio ritmo. Esta guía es orientativa y busca acompañarte a observar sus logros.
+      </div>
+      <div id="milestonesContainer" class="milestones-list"></div>
+    </section>
+
+    <!-- SECCIÓN 3: RINCÓN DE CRIANZA POSITIVA (ACORDEÓN) -->
+    <section class="section-block">
+      <h2>Rincón de Crianza Positiva y Cuidadores</h2>
+      <p class="section-desc">[Breve introducción sobre el acompañamiento emocional a mamás, papás y cuidadores.]</p>
+
+      <div class="accordion">
+        <details>
+          <summary>¿Qué hacer ante un berrinche o rabieta?</summary>
+          <div class="accordion-body">
+            [PENDIENTE: Agregar pautas breves de corregulación emocional, validación y calma.]
+          </div>
+        </details>
+        <details>
+          <summary>Uso responsable de pantallas (0 a 5 años)</summary>
+          <div class="accordion-body">
+            [PENDIENTE: Agregar recomendaciones de tiempo por edad y alternativas de juego sin pantallas.]
+          </div>
+        </details>
+        <details>
+          <summary>Cuidar tu propia salud mental mientras crías</summary>
+          <div class="accordion-body">
+            [PENDIENTE: Agregar recordatorios de autocuidado, redes de apoyo y señales para pedir ayuda.]
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: DIRECTORIO LOCAL DE APOYO -->
+    <section class="section-block directory-section">
+      <h2>Directorio de Apoyo en Jesús María</h2>
+      <p class="section-desc">Espacios y líneas gratuitas a las que puedes acudir si necesitas orientación o acompañamiento.</p>
+
+      <div class="directory-grid">
+        <div class="dir-card">
+          <h3>CSMC Jesús María</h3>
+          <p>[PENDIENTE: Dirección exacta]</p>
+          <p><strong>Horario:</strong> [PENDIENTE]</p>
+          <p><strong>Contacto:</strong> [PENDIENTE]</p>
+        </div>
+        <div class="dir-card">
+          <h3>Centro de Salud Jesús María</h3>
+          <p>[PENDIENTE: Dirección exacta]</p>
+          <p><strong>Horario:</strong> [PENDIENTE]</p>
+          <p><strong>Contacto:</strong> [PENDIENTE]</p>
+        </div>
+        <div class="dir-card">
+          <h3>DEMUNA / Área Comunitaria</h3>
+          <p>[PENDIENTE: Dirección exacta]</p>
+          <p><strong>Horario:</strong> [PENDIENTE]</p>
+          <p><strong>Contacto:</strong> [PENDIENTE]</p>
+        </div>
+        <div class="dir-card dir-highlight">
+          <h3>Líneas Nacionales Gratuitas</h3>
+          <p><strong>Línea 113 (Opción 5):</strong> Orientación en salud mental.</p>
+          <p><strong>Línea 100:</strong> Apoyo frente a violencia familiar.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Salud Mental Integral para Todos</strong> · [Área Comunitaria / Subgerencia de Salud y Bienestar Social]</p>
+      <p class="footer-note">[PENDIENTE: Enlace opcional a formulario de sugerencias o créditos del proyecto]</p>
+    </div>
+  </footer>
+
+  <!-- Scripts (data.js debe ir antes de app.js) -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
