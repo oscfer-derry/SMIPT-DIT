@@ -677,3 +677,6 @@ h3, h4, summary, button, .tab-btn, .age-btn, .chip, .btn-pdf, .btn-whatsapp {
 .timeline-card li::marker {
   color: var(--oliva-acento);
 }
+.accordion-body .btn-pdf {
+  margin-top: 12px;
+}
