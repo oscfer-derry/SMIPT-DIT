@@ -100,26 +100,151 @@ const ACTIVIDADES = [
   },
 
   // --- 1 A 2 AÑOS ---
+const tarjetasEstimulacion = [
+  // 1. ÁREA: PSICOMOTRICIDAD
   {
-    edad: "1-2a",
-    area: "cognitivo",
-    titulo: "[Título de actividad 1-2 años Cognitivo]",
-    duracion: "10 min",
-    materiales: "[Materiales caseros]",
-    pasos: "[PENDIENTE: Escribe aquí los pasos.]",
-    fortalece: "[¿Qué habilidad fortalece?]",
-    tip: "[Ojo al dato: tip breve]"
+    id: 1,
+    area: "Psicomotricidad",
+    edad: "1 a 2 años",
+    titulo: "El camino de las estrellas",
+    materiales: [
+      "Estrellas grandes de cartulina protegidas con papel adhesivo",
+      "Cinta masking tape",
+      "Aros grandes y pequeños",
+      "Conos"
+    ],
+    comoJugar: "Arma un recorrido pegando las estrellas en el suelo y ubicando aros y conos en zigzag. Invita al niño a caminar o gatear pisando las estrellas, entrando y saliendo de los aros y rodeando los conos mientras lo acompañas con frases de ánimo.",
+    fortalece: "Control postural, equilibrio dinámico, coordinación del desplazamiento y motricidad gruesa.",
+    ojoAlDato: "Adapta el recorrido según sus posibilidades; si aún no camina con seguridad, permítele hacerlo gateando o de tu mano sin apurar su ritmo."
   },
   {
-    edad: "1-2a",
-    area: "autonomia",
-    titulo: "[Título de actividad 1-2 años Autonomía/Rutinas]",
-    duracion: "Durante la rutina",
-    materiales: "[Objetos de casa]",
-    pasos: "[PENDIENTE: Escribe aquí los pasos.]",
-    fortalece: "[¿Qué habilidad fortalece?]",
-    tip: "[Ojo al dato: tip breve]"
+    id: 2,
+    area: "Psicomotricidad",
+    edad: "1 a 2 años",
+    titulo: "Jala y descubre el arbolito",
+    materiales: [
+      "Un árbol de Navidad de cartulina",
+      "Tiras anchas de papel crepé o papel verde"
+    ],
+    comoJugar: "Pega tiras de papel sobre el árbol de cartulina y acompaña al niño hasta él (gateando o caminando). Muéstrale una tira y anímalo a jalarla hasta desprenderla; luego regresen y vayan por otra hasta que caigan todas.",
+    fortalece: "Agarre, coordinación óculo-manual y control de las manos al alcanzar y jalar.",
+    ojoAlDato: "Cuida que no se lleve el papel a la boca; si le cuesta iniciar el movimiento, ayúdalo suavemente sosteniendo la punta de la tira."
   },
+
+  // 2. ÁREA: LENGUAJE
+  {
+    id: 3,
+    area: "Lenguaje",
+    edad: "1 a 2 años",
+    titulo: "La bolsa de las frutas misteriosas",
+    materiales: [
+      "Una bolsa negra u opaca pequeña",
+      "Figuras o imágenes de frutas en cartón (manzana, plátano, zanahoria)"
+    ],
+    comoJugar: "Guarda las frutas dentro de la bolsa y hazle un nudo. Anima al niño a tocarla preguntando '¿Qué hay ahí?'. Cuando intente meter la mano y no pueda, haz el gesto de abrir y pregunta '¿Quieres que lo ABRA?'. Espera a que te mire, haga un gesto o emita un sonido antes de desatar la bolsa y nombrar la fruta que descubre.",
+    fortalece: "Lenguaje funcional, intención comunicativa y aprendizaje de palabras clave para pedir ayuda sin frustración.",
+    ojoAlDato: "Aplica la espera estructurada: no abras la bolsa de inmediato, dale al menos 3 segundos para que sienta la necesidad de comunicarse contigo."
+  },
+  {
+    id: 4,
+    area: "Lenguaje",
+    edad: "1 a 2 años",
+    titulo: "Delivery para animales",
+    materiales: [
+      "Paletas pequeñas con la cara de un animal (conejo o mono) con una ranura en la boca",
+      "3 o 4 piezas de 'comida' (zanahorias o plátanos)"
+    ],
+    comoJugar: "Invita al niño a llevarle la comida al animal. Tras la primera pieza, cubre la boca del animal con tu mano y pregunta '¿El mono quiere MÁS?', modelando la palabra. Espera a que intente decir 'más' o hacer un gesto para quitar la mano y permitirle seguir alimentándolo.",
+    fortalece: "Vocabulario de petición ('más' / 'toma'), contacto visual y turnos comunicativos.",
+    ojoAlDato: "Si aún no dice la palabra clara, valida y celebra cualquier sonido, mirada o gesto que use con la intención de pedir más."
+  },
+
+  // 3. ÁREA: SOCIOEMOCIONAL
+  {
+    id: 5,
+    area: "Socioemocional",
+    edad: "1 a 2 años",
+    titulo: "Abrazo de peluches",
+    materiales: [
+      "Una caja decorada",
+      "El peluche favorito del niño",
+      "Música suave"
+    ],
+    comoJugar: "Saca el peluche de la caja y abrázalo de forma expresiva diciendo '¡Aaaah, abrazo!' (cruzando los brazos sobre el pecho). Entrégaselo al niño y motívalo a abrazarlo con frases cariñosas ('¡Qué lindo abrazo!', 'Dile: te quiero, oso'). Luego, pon música y al detenerla di '¡abrazo!' para que abrace a su muñeco.",
+    fortalece: "Vínculo afectivo, expresión de emociones y asociación de gestos de cariño con palabras.",
+    ojoAlDato: "Acompaña siempre la palabra con un gesto exagerado y una sonrisa; los gestos son el puente natural para que el niño empiece a usar palabras."
+  },
+  {
+    id: 6,
+    area: "Socioemocional",
+    edad: "1 a 2 años",
+    titulo: "Camino de los gestos",
+    materiales: [
+      "Dos aros o marcas en el suelo para delimitar estaciones"
+    ],
+    comoJugar: "Crea un pequeño circuito de dos estaciones. En la primera, pon tu mano frente al niño diciendo '¡Hola! ¡Chócala!' para que responda chocando los cinco. En la segunda, espéralo con los brazos abiertos haciendo el gesto de abrazar y diciendo '¡Dame un abrazo!'. Al lograrlo, celébralo con palabras de afecto.",
+    fortalece: "Habilidades sociales de saludo y despedida, seguridad emocional e imitación social.",
+    ojoAlDato: "Practica estos 'mensajes de amor' en las rutinas diarias de casa al llegar, saludar o despedirse para reforzar su confianza."
+  },
+
+  // 4. ÁREA: COGNITIVO
+  {
+    id: 7,
+    area: "Cognitivo",
+    edad: "1 a 2 años",
+    titulo: "Alimenta a la granja",
+    materiales: [
+      "4 vasos decorados con animales (pollito, vaca, chancho, oveja) con un agujero en la tapa",
+      "Una caja de zapatos",
+      "Canchita (popcorn) o pompones grandes"
+    ],
+    comoJugar: "Acomoda los 4 vasos dentro de la caja junto a la canchita. Invita al niño a tomar los granos con su mano e introducirlos por los agujeros de los vasos para 'alimentar' a cada animal hasta guardarlos todos.",
+    fortalece: "Noción de permanencia del objeto, relación causa-efecto, atención sostenida y pinza digital.",
+    ojoAlDato: "Supervisa en todo momento que no se lleve piezas pequeñas a la boca y deja que explore primero qué vaso prefiere llenar."
+  },
+  {
+    id: 8,
+    area: "Cognitivo",
+    edad: "1 a 2 años",
+    titulo: "Trasladamos los regalos",
+    materiales: [
+      "Canastas",
+      "Imágenes grandes de regalos en cartulina de tres colores (azul, rojo, amarillo)",
+      "Cinta masking tape"
+    ],
+    comoJugar: "Coloca una canasta con regalos en un extremo y otra en el extremo opuesto, marcando caminos paralelos por color. Pídele al niño que elija un regalo, recorra el camino correspondiente y lo deposite dentro de la otra canasta.",
+    fortalece: "Clasificación básica por colores, seguimiento de secuencias y orientación espacial.",
+    ojoAlDato: "Si el niño requiere mayor apoyo, acorta la distancia entre las canastas y enfócate primero en un solo color antes de sumar los demás."
+  },
+
+  // 5. ÁREA: AUTONOMÍA / RUTINAS
+  {
+    id: 9,
+    area: "Autonomía / Rutinas",
+    edad: "1 a 2 años",
+    titulo: "El tesoro del agua",
+    materiales: [
+      "Un táper transparente con cierre sencillo (que el niño no pueda abrir solo)",
+      "Su tomatodo o botella con agua"
+    ],
+    comoJugar: "Guarda el tomatodo dentro del táper cerrado y entrégaselo. Cuando intente sacarlo y no pueda, espera a que busque tu ayuda con la mirada. Modela el signo de 'agua' (dedos a la barbilla) y pregunta '¿Quieres agua?'. Una vez que haga un gesto o sonido, abre el táper y entrégale su botella para que beba solo.",
+    fortalece: "Autonomía para expresar necesidades fisiológicas (sed), resolución de pequeños retos cotidianos y comunicación funcional.",
+    ojoAlDato: "No resuelvas el 'obstáculo' antes de que te mire o te lo pida; ese pequeño reto es lo que despierta su iniciativa para pedir ayuda."
+  },
+  {
+    id: 10,
+    area: "Autonomía / Rutinas",
+    edad: "1 a 2 años",
+    titulo: "El descanso de los 'Globos desinflados'",
+    materiales: [
+      "Un globo sin inflar",
+      "El peluche o juguete de apego del niño"
+    ],
+    comoJugar: "Infla el globo y suéltalo haciendo el sonido '¡Pssss!'. Invítalo a jugar a que son globos que se desinflan: al hacer el sonido, guíalo para que se agache lentamente hasta quedar acostado en el suelo o sobre tu regazo. Entrégale su peluche, dale un beso y susurra '¡A dormir! Shhh... silencio'.",
+    fortalece: "Autorregulación, comprensión de rutinas de descanso y transiciones suaves de la acción a la calma.",
+    ojoAlDato: "Los sonidos suaves como el '¡Pssss!' ayudan a que el cerebro del niño anticipe y procese la transición hacia el descanso o la siesta sin resistencia."
+  }
+];
 
   // --- 3 AÑOS ---
   {
@@ -236,3 +361,4 @@ const HITOS = {
     }
   ]
 };
+
