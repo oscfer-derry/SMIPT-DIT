@@ -681,3 +681,29 @@ h3, h4, summary, button, .tab-btn, .age-btn, .chip, .btn-pdf, .btn-whatsapp {
 .accordion-body .btn-pdf {
   margin-top: 12px;
 }
+.hero {
+  position: relative;
+}
+
+.hero-logo {
+  position: absolute;
+  top: 20px;
+  left: 24px;
+  width: 82px;
+  height: 82px;
+  object-fit: contain;
+  background: #FFFFFF;
+  border-radius: 50%;
+  padding: 4px;
+  box-shadow: 0 4px 12px rgba(43, 52, 69, 0.12);
+}
+
+@media (max-width: 640px) {
+  .hero-logo {
+    position: static;
+    display: block;
+    margin: 0 auto 12px;
+    width: 72px;
+    height: 72px;
+  }
+}
