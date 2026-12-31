@@ -201,18 +201,107 @@ const ACTIVIDADES = [
     tip: "Los sonidos suaves como el '¡Pssss!' ayudan a que el cerebro del niño anticipe y procese la transición hacia el descanso o la siesta sin resistencia."
   },
 
-  // --- 3 AÑOS ---
+// --- 3 AÑOS ---
+  {
+    edad: "3a",
+    area: "psicomotricidad",
+    titulo: "Sigue las pisadas del camino (3 años)",
+    duracion: "10 a 15 min",
+    materiales: "Hojas de papel reciclado, plumón, cinta adhesiva (o cojines/toallas dobladas para marcar paradas).",
+    pasos: "Dibujen juntos las huellas de sus pies en varias hojas y péguenlas en el suelo armando un caminito en distintas direcciones, intercalando con cojines o círculos hechos con cinta. Invita al niño a recorrer el circuito siguiendo la forma y posición de cada huella, animándolo en cada paso.",
+    fortalece: "Coordinación dinámica, equilibrio, orientación espacial y control postural.",
+    tip: "Si al inicio le cuesta mantener el equilibrio en las pisadas, acompáñalo de la mano y permítele avanzar a su propio ritmo antes de probar hacerlo más rápido."
+  },
+  {
+    edad: "3a",
+    area: "psicomotricidad",
+    titulo: "Armemos un erizo con plastilina (3 años)",
+    duracion: "15 a 20 min",
+    materiales: "Plastilina (o masa casera), fideos spaghetti crudos y ojos movibles (o botones pequeños / bolitas de papel).",
+    pasos: "Motiva al niño a amasar y darle forma al cuerpo de un erizo con la plastilina. Luego, pídele que le ponga los ojitos y que vaya insertando los fideos spaghetti uno por uno sobre el lomo para formar las púas del animalito.",
+    fortalece: "Motricidad fina, fuerza en los dedos, pinza digital y coordinación ojo-mano.",
+    tip: "Puedes sumar un reto extra dejando que el niño parta los fideos spaghetti con sus propios dedos en trozos de distintos tamaños antes de clavarlos."
+  },
   {
     edad: "3a",
     area: "lenguaje",
-    titulo: "[Título de actividad 3 años Lenguaje]",
+    titulo: "Cuentos a nuestro estilo (3 años)",
     duracion: "10 a 15 min",
-    materiales: "[Materiales caseros]",
-    pasos: "[PENDIENTE: Escribe aquí los pasos.]",
-    fortalece: "[¿Qué habilidad fortalece?]",
-    tip: "[Ojo al dato: tip breve]"
+    materiales: "Un cuento que tengan en casa, una revista o fotos familiares del celular/álbum.",
+    pasos: "Siéntense juntos a mirar las imágenes, pero en lugar de solo leer el texto, invítalo a 'contarte' qué ve y qué cree que va a pasar después. Hazle preguntas abiertas como: '¿Y a dónde crees que va ese perrito?', '¿Cómo se sentirá esta niña?' o '¿Qué le dirías tú?'.",
+    fortalece: "Lenguaje expresivo y comprensivo, imaginación, armado de oraciones completas y turnos de conversación.",
+    tip: "No corrijas sus palabras si se equivoca al pronunciar o armar la frase; simplemente repítesela de forma correcta y natural dentro de tu respuesta (ej. si dice 'el gatico ta mimido', responde '¡sí, el gatito está dormido!')."
   },
-
+  {
+    edad: "3a",
+    area: "lenguaje",
+    titulo: "Detective de sonidos en casa (3 años)",
+    duracion: "5 a 10 min",
+    materiales: "Ninguno.",
+    pasos: "Siéntense en silencio un minuto con los ojos cerrados y jueguen a escuchar qué suena alrededor: un carro pasando, el agua del caño, la licuadora, un pájaro o los pasos en la sala. Luego ábranlos y nombren juntos qué escucharon, si fue un sonido fuerte o suave, cerca o lejos.",
+    fortalece: "Atención auditiva, vocabulario descriptivo y capacidad de escuchar antes de hablar.",
+    tip: "Puedes hacerlo también mientras caminan a la tienda o al parque. Ponerle palabras a lo que escuchan en la vida real es una de las formas más fáciles de ampliar su vocabulario sin necesidad de materiales."
+  },
+  {
+    edad: "3a",
+    area: "socioemocional",
+    titulo: "El termómetro de las emociones con sus juguetes (3 años)",
+    duracion: "10 a 15 min",
+    materiales: "Dos o tres muñecos/peluches favoritos del niño y hojas con 4 caritas dibujadas (alegre, triste, asustado y enojado).",
+    pasos: "Inventen juntos pequeñas escenas cotidianas usando sus juguetes: 'al osito se le cayó su torre y se enojó', 'el muñeco escuchó un ruido fuerte y se asustó', 'perdió su juguete y está triste'. Pausa y pregúntale qué emoción siente el juguete, muéstrale la carita correspondiente y practiquen juntos cómo ayudarlo (darle un abrazo, respirar hondo y soplar despacio).",
+    fortalece: "Reconocimiento y expresión de emociones básicas, empatía y estrategias iniciales de autorregulación.",
+    tip: "Valida siempre la emoción ('está bien enojarse, pero patear puede lastimar'). Así le enseñas que todas las emociones son válidas y que existen formas seguras de expresarlas."
+  },
+  {
+    edad: "3a",
+    area: "socioemocional",
+    titulo: "Nuestro escudo de la calma (3 años)",
+    duracion: "15 a 20 min",
+    materiales: "Una hoja o cartulina con el contorno de un escudo (y una oreja tachada dibujada adentro), témpera, un platito, ropa que se pueda manchar o mandil, y paños húmedos.",
+    pasos: "Conversen en casa sobre cómo se sienten las mascotas, los bebés o nosotros mismos cuando hay muchos gritos o ruidos fuertes. Explícale que harán un 'escudo' que representa el acuerdo de hablar suavecito. Luego, invítalo a pintar o repasar el contorno del escudo usando su dedo índice con témpera y péguenlo en un lugar visible de la casa.",
+    fortalece: "Empatía hacia los demás, conciencia sobre el cuidado del espacio común y control motriz fino.",
+    tip: "Al terminar, celebra su esfuerzo con un 'aplauso suavecito' para reforzar de forma divertida y concreta que cuidar el volumen de la voz nos ayuda a estar tranquilos."
+  },
+  {
+    edad: "3a",
+    area: "cognitivo",
+    titulo: "La estatua en los círculos (3 años)",
+    duracion: "10 a 15 min",
+    materiales: "Círculos hechos con cinta en el piso (o cojines/tapers de distintos colores) y música alegre desde el celular.",
+    pasos: "Coloca varios círculos o cojines en el suelo y pon música mientras el niño camina o baila alrededor. Cuando pauses la música, dale una indicación divertida: meterse al círculo de un color específico, pisar con un solo pie o con ambos, o abrazarse entre ustedes según un número que digas.",
+    fortalece: "Atención sostenida, autocontrol (detenerse al parar la música), reconocimiento de colores, nociones de cantidad y lateralidad.",
+    tip: "Empieza con consignas simples (como solo buscar un color) y, cuando ya las domine, ve sumando retos como la cantidad de pies o cuántas personas entran."
+  },
+  {
+    edad: "3a",
+    area: "cognitivo",
+    titulo: "Collares y cuadros de fideos (3 años)",
+    duracion: "15 a 20 min",
+    materiales: "Fideos de distintos tipos (codito, canuto grueso o delgado), pabilo o lana, goma/silicona líquida y hojas con dibujos simples (flores, estrellas, soles o animalitos).",
+    pasos: "Propón dos retos creativos: pasar los fideos por el pabilo o lana para armar un collar o pulsera, y pegar fideos sobre las hojas dibujadas para rellenar figuras o crearles brazos, piernas y cabello a personajes sencillos.",
+    fortalece: "Planificación, razonamiento lógico, percepción visual, seriación y creatividad.",
+    tip: "Deja que el niño elija libremente qué figura completar y el orden de los fideos; tomar pequeñas decisiones durante el juego estimula su autonomía y confianza."
+  },
+  {
+    edad: "3a",
+    area: "autonomia",
+    titulo: "Tortuguitas y conejos (3 años)",
+    duracion: "5 a 10 min",
+    materiales: "Ninguno (solo tus palmas y un espacio despejado en la sala o patio).",
+    pasos: "Explícale que se moverán al ritmo de tus aplausos. Cuando aplaudas lento y suavecito ('pom... pom... pom'), caminarán muy despacio como tortuguitas. Cuando aplaudas fuerte y rápido ('¡pom-pom-pom-pom!'), podrán saltar como conejos cuidando de no chocar con los muebles ni con los demás.",
+    fortalece: "Autorregulación corporal, paso de la acción a la calma, respeto por el espacio personal y seguimiento de indicaciones.",
+    tip: "Este juego es buenísimo para usar antes de las transiciones difíciles en casa (como pasar del juego a la hora de comer o dormir), terminando siempre con la secuencia lenta y suave."
+  },
+  {
+    edad: "3a",
+    area: "autonomia",
+    titulo: "Acuerdos y canción para empezar y terminar (3 años)",
+    duracion: "5 a 10 min",
+    materiales: "Un celular o parlante con una canción alegre para iniciar y otra tranquila para cerrar.",
+    pasos: "Antes de empezar a jugar o hacer una actividad en casa, siéntense un minuto a repasar acuerdos sencillos usando gestos: 'orejitas para escuchar', 'manito arriba para hablar' y 'esperamos nuestro turno'. Luego bailen la canción de inicio con estiramientos suaves (saltitos, brazos arriba y abajo) y, al terminar, cierren guardando juntos con la canción de despedida.",
+    fortalece: "Comprensión de rutinas de inicio y cierre, seguridad emocional, autorregulación y hábitos de convivencia.",
+    tip: "Mantener siempre la misma señal con las manos (como señalar tu oreja o levantar la mano) ayuda a que el niño entienda lo que sigue sin necesidad de levantar la voz ni repetir la orden."
+  },
   // --- 4 A 5 AÑOS ---
   {
     edad: "4-5a",
