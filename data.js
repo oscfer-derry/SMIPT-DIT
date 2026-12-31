@@ -302,17 +302,107 @@ const ACTIVIDADES = [
     fortalece: "Comprensión de rutinas de inicio y cierre, seguridad emocional, autorregulación y hábitos de convivencia.",
     tip: "Mantener siempre la misma señal con las manos (como señalar tu oreja o levantar la mano) ayuda a que el niño entienda lo que sigue sin necesidad de levantar la voz ni repetir la orden."
   },
-  // --- 4 A 5 AÑOS ---
+// --- 4 A 5 AÑOS ---
+  {
+    edad: "4-5a",
+    area: "psicomotricidad",
+    titulo: "La masa de nuestras emociones (4 a 5 años)",
+    duracion: "15 a 20 min",
+    materiales: "Harina, sal, un poco de agua, un recipiente, un pedazo de cartón y semillitas o menestras.",
+    pasos: "Mezclen juntos la harina y la sal en el recipiente. Luego, agrega agua poco a poco mientras amasan con sus manos: si se sienten enojados, pueden apretar fuerte; si están tranquilos o tristes, amasen despacito. Al final, presionen la masa sobre un cartón y peguen algunas semillitas alrededor, nombrando cosas que los ayudan a sentirse mejor (abrazos, respirar, jugar, escuchar música).",
+    fortalece: "Motricidad fina, fuerza en las manos, coordinación bilateral y autorregulación emocional a través del tacto.",
+    tip: "No hay una forma correcta de mezclar ni de moldear; acompáñalo poniendo palabras a lo que observas ('veo manos fuertes', 'veo manos suaves') sin corregir su creación."
+  },
+  {
+    edad: "4-5a",
+    area: "psicomotricidad",
+    titulo: "El molino de la calma (4 a 5 años)",
+    duracion: "15 a 20 min",
+    materiales: "Una hoja de papel cuadrada, tijera punta roma, un lápiz con borrador o sorbete, y un chinche o alfiler (colocado solo por el adulto).",
+    pasos: "Dibuja cuatro líneas desde las esquinas hacia el centro sin llegar a tocarlo. Invita al niño a recortar por las líneas con cuidado y a doblar las puntas hacia el centro para formar un molino. Cuando esté listo y sujeto por ti, practiquen soplar despacio y fuerte para ver cómo gira y sentir cómo su respiración se vuelve más tranquila.",
+    fortalece: "Precisión en el recortado, coordinación ojo-mano, control del soplo y regulación de la respiración.",
+    tip: "Si al niño aún le cuesta usar la tijera, sostén la hoja mientras él corta o hagan turnos. Luego pueden guardar el molino en un lugar especial de la casa para usarlo cuando necesite calmarse."
+  },
+  {
+    edad: "4-5a",
+    area: "lenguaje",
+    titulo: "Mi rostro, mis emociones (4 a 5 años)",
+    duracion: "15 a 20 min",
+    materiales: "Hojas o cartulinas, fotos impresas del niño haciendo distintas caras (o dibujos simples de caritas), colores, crayones o témperas.",
+    pasos: "Pega cada foto o carita en el centro de una hoja y jueguen a adivinar qué emoción es (alegría, tristeza, enojo, miedo, sorpresa). Invita al niño a decorar alrededor usando los colores que él relacione con esa emoción y conversen juntos sobre cuándo se ha sentido así últimamente.",
+    fortalece: "Vocabulario emocional, expresión verbal de experiencias propias, creatividad y conversación por turnos.",
+    tip: "Al terminar, peguen las hojas en la pared como una 'mini galería' para que el niño pueda mostrarlas y contar qué quiso expresar en cada una."
+  },
+  {
+    edad: "4-5a",
+    area: "lenguaje",
+    titulo: "Detectives de convivencia en el paseo (4 a 5 años)",
+    duracion: "15 a 20 min",
+    materiales: "Una hoja con 4 dibujos simples (la puerta del parque, un árbol/banca, un perrito y un columpio), un lápiz o stickers de carita feliz y triste.",
+    pasos: "Durante un paseo por el parque o la cuadra, jueguen a ser detectives que observan cómo se cuida el lugar. En cada punto, conversen juntos: ¿está limpio o hay basura?, ¿los perritos van con correa?, ¿los niños comparten los juegos sin empujar? Luego, decidan juntos si ponen una carita feliz o triste al lado del dibujo.",
+    fortalece: "Lenguaje descriptivo, argumentación sencilla ('por qué creemos eso'), empatía y conciencia del espacio común.",
+    tip: "Al volver a casa, repasen la hoja en familia y pregúntale qué regla sencilla propondría él para que el parque esté siempre bonito."
+  },
   {
     edad: "4-5a",
     area: "socioemocional",
-    titulo: "[Título de actividad 4-5 años Socioemocional]",
-    duracion: "15 min",
-    materiales: "[Materiales caseros]",
-    pasos: "[PENDIENTE: Escribe aquí los pasos.]",
-    fortalece: "[¿Qué habilidad fortalece?]",
-    tip: "[Ojo al dato: tip breve]"
-  }
+    titulo: "La respiración del caracol (4 a 5 años)",
+    duracion: "10 a 15 min",
+    materiales: "Una hoja con un caracol dibujado en espiral y colores o crayones.",
+    pasos: "Invita al niño a colorear el caracol y a ponerle un nombre. Luego, enséñale a poner su dedo donde empieza el caparazón: mientras el dedo camina hacia el centro, toman aire por la nariz; al llegar al centro, regresan despacio por el mismo camino botando el aire por la boca. Repitan dos o tres veces y pregúntale cómo se siente su cuerpo.",
+    fortalece: "Autorregulación emocional, conciencia de la respiración y estrategias concretas para volver a la calma.",
+    tip: "Practica este juego en un momento tranquilo del día antes de que aparezca un enojo o frustración; así le resultará mucho más fácil recordarlo cuando de verdad lo necesite."
+  },
+  {
+    edad: "4-5a",
+    area: "socioemocional",
+    titulo: "Mural de acuerdos con manos de líder (4 a 5 años)",
+    duracion: "15 a 20 min",
+    materiales: "Hojas o papelógrafo, crayones o colores y cinta adhesiva.",
+    pasos: "Conversen sobre cómo los superhéroes usan sus poderes para cuidar a los demás, y explícale que en casa también tenemos el 'superpoder de ser líderes con nuestras manos' (recoger un papel, compartir un juego, hablar suave). Dibujen o coloreen juntos 3 o 4 reglas de convivencia para el hogar y péguenlas en una pared visible.",
+    fortalece: "Sentido de responsabilidad, trabajo en equipo, empatía y construcción de acuerdos familiares.",
+    tip: "Dejar que el niño elija y pinte las reglas hace que se sienta parte del acuerdo y esté mucho más dispuesto a cumplirlas sin necesidad de regaños."
+  },
+  {
+    edad: "4-5a",
+    area: "cognitivo",
+    titulo: "¿Qué se llevó el viento? (4 a 5 años)",
+    duracion: "10 min",
+    materiales: "De 3 a 5 objetos o juguetes pequeños de casa (ej. carro, muñeca, media, cuchara, pelota) y una manta o toalla.",
+    pasos: "Coloca 3 objetos sobre la mesa y nómbrenlos juntos en voz alta. Pídele al niño que cierre los ojos mientras tú dices '¡shhh, que viene el viento!' y escondes uno debajo de la manta o detrás de ti. Al abrir los ojos, deberá recordar y decir cuál es el objeto que falta. Si acierta, repite sumando 4 y luego 5 objetos.",
+    fortalece: "Memoria de trabajo, atención sostenida, concentración y vocabulario.",
+    tip: "Si le cuesta recordar cuál falta, dale pistas divertidas en lugar de decirle la respuesta ('tiene cuatro ruedas…' o 'sirve para tomar la sopa')."
+  },
+  {
+    edad: "4-5a",
+    area: "cognitivo",
+    titulo: "Misión de compras con lista visual (4 a 5 años)",
+    duracion: "15 a 20 min",
+    materiales: "Una hoja con dibujos de 4 o 5 objetos/frutas que haya en casa, otros objetos que NO estén en la lista (para despistar) y una bolsa de tela.",
+    pasos: "Esconde los objetos en distintos rincones de la sala o cocina mezclados con otros que no están en la lista. Dale al niño la bolsa y la lista con dibujos: deberá caminar (sin correr), buscar solo los objetos que aparecen en su hoja y marcarlos con un check o sticker al guardarlos. Al final, revisen juntos la bolsa como en la caja registradora.",
+    fortalece: "Planificación, atención selectiva, control inhibitorio (no agarrar lo que no está en la lista) y memoria visual.",
+    tip: "Para hacerlo más emocionante, puedes darle pistas si le falta alguno ('te falta algo amarillo que se come') y celebrar cuando complete toda la lista."
+  },
+  {
+    edad: "4-5a",
+    area: "autonomia",
+    titulo: "Mini chefs: armando nuestra pizza paso a paso (4 a 5 años)",
+    duracion: "20 min",
+    materiales: "Un mandil o polo viejo, plato, cuchara, tortilla (o pan pita/tostada), salsa de tomate, jamón y queso.",
+    pasos: "Lávense las manos juntos y preparen la mesa. Explícale que harán una pizza en orden, siguiendo una indicación a la vez: 1) poner la tortilla en el plato, 2) esparcir la salsa en círculos despacio, 3) colocar el jamón, y 4) cubrir con queso. Al final, caliéntenla con tu ayuda, compartan en familia y conversen sobre qué paso les gustó más.",
+    fortalece: "Seguimiento de secuencias, control inhibitorio (esperar cada paso antes de avanzar), autonomía en la cocina y hábitos de higiene.",
+    tip: "Da una sola consigna por vez y deja que él realice cada paso a su ritmo, aunque la salsa no quede perfecta; eso refuerza su confianza y motricidad."
+  },
+  {
+    edad: "4-5a",
+    area: "autonomia",
+    titulo: "Cada juguete a su casita (4 a 5 años)",
+    duracion: "10 a 15 min",
+    materiales: "Juguetes u objetos cotidianos mezclados y 3 o 4 cajas, tápers o canastas (puedes marcarlas por color o tipo).",
+    pasos: "Antes de empezar a ordenar el cuarto o la sala, conviértelo en un reto: asigna una 'casita' (caja o canasta) a cada color o tipo de objeto (ej. todos los carros juntos, todos los bloques juntos, o rojo con rojo). Pon una canción alegre y clasifiquen juntos cada objeto en su lugar hasta que todo quede listo.",
+    fortalece: "Clasificación lógica, hábitos de orden, organización del espacio y autonomía en las tareas del hogar.",
+    tip: "Usar categorías visuales claras (como un dibujo o papel de color pegado fuera de la caja) ayuda a que el niño pueda ordenar solo sin depender de que le indiques dónde va cada cosa."
+  },
 ];
 
 const HITOS = {
