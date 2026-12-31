@@ -390,3 +390,150 @@ body {
   font-size: 0.82rem;
   opacity: 0.85;
 }
+
+/* --- RINCÓN DE CRIANZA POSITIVA Y VIDEOS --- */
+.crianza-section {
+  background: linear-gradient(180deg, rgba(220, 229, 242, 0.35) 0%, rgba(255, 243, 206, 0.35) 100%);
+  padding: 32px 24px;
+  border-radius: 24px;
+  border: 1px solid rgba(61, 95, 148, 0.08);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 28px;
+}
+
+.badge-suave {
+  display: inline-block;
+  background: var(--amarillo-pastel);
+  color: #6B4F00;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.sub-block {
+  margin-top: 26px;
+}
+
+.sub-title {
+  color: var(--azul-acento);
+  font-size: 1.15rem;
+  margin-bottom: 16px;
+}
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Mantiene el video responsivo en formato 16:9 */
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  background: #DCE5F2;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.video-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.video-tag {
+  align-self: flex-start;
+  background: var(--oliva-pastel);
+  color: var(--oliva-acento);
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.video-body h4 {
+  color: var(--text-main);
+  font-size: 1.08rem;
+}
+
+.video-body p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.btn-pdf {
+  margin-top: auto;
+  display: inline-block;
+  text-align: center;
+  background: var(--azul-pastel);
+  color: var(--azul-acento);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.88rem;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: background 0.15s ease;
+}
+
+.btn-pdf:hover {
+  background: var(--azul-acento);
+  color: #FFFFFF;
+}
+
+/* Acordeón moderno */
+.modern-accordion details {
+  border-left: 5px solid var(--azul-acento);
+  transition: box-shadow 0.2s ease;
+}
+
+.modern-accordion details[open] {
+  border-left-color: var(--oliva-acento);
+}
+
+.modern-accordion summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modern-accordion summary::after {
+  content: "+";
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--azul-acento);
+}
+
+.modern-accordion details[open] summary::after {
+  content: "−";
+  color: var(--oliva-acento);
+}
