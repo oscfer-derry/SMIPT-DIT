@@ -82,11 +82,13 @@ h3, h4, summary, button, .tab-btn, .age-btn, .chip, .btn-pdf, .btn-whatsapp {
 }
 
 .hero h1 {
+  display: block;
+  width: 100%;
   color: var(--azul-acento);
   font-size: clamp(1.8rem, 4.5vw, 2.6rem);
   font-weight: 700;
-  text-align: center;
-  margin: 0 auto 10px;
+  text-align: center !important;
+  margin: 0 auto 10px !important;
 }
 
 .subtitle {
