@@ -25,13 +25,25 @@
   padding: 0;
 }
 
+/* Textos generales y párrafos */
 body {
-  font-family: 'Nunito', sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   background-color: var(--bg-page);
   color: var(--text-main);
   line-height: 1.6;
 }
 
+/* Títulos con personalidad */
+h1, h2, h3, h4, summary {
+  font-family: "Huninn", sans-serif;
+  font-weight: 400; /* Huninn solo tiene peso 400, así evita distorsiones */
+  letter-spacing: 0.3px;
+}
+
+/* Botones y etiquetas siguen en Plus Jakarta Sans para buena legibilidad */
+button, .tab-btn, .age-btn, .chip, .btn-pdf, .btn-whatsapp {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
 .container {
   max-width: 1080px;
   margin: 0 auto;
