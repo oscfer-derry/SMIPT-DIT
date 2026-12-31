@@ -366,10 +366,11 @@ h3, h4, summary, button, .tab-btn, .age-btn, .chip, .btn-pdf, .btn-whatsapp {
 }
 
 /* Directorio */
+/* Directorio */
 .directory-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
 }
 
 .dir-card {
