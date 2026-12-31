@@ -56,7 +56,7 @@ const ACTIVIDADES = [
     materiales: "Aceite o crema neutra para bebé y una manta suave.",
     pasos: "Frota tus manos para calentarlas, míralo a los ojos y pídele permiso con voz suave. Realiza masajes lentos desde sus brazos hacia las manos y desde sus muslos hacia los pies, describiendo lo que tocas. Termina siempre con un abrazo y un beso.",
     fortalece: "Apego seguro, regulación emocional, relajación y confianza en el cuidador.",
-    tip: "Pedirle permiso antes de tocarlo y observar si lo disfruta respeta su cuerpo y fortalece un vínculo basado en el buen trato."
+    tip: "Observar si lo disfruta, respeta su cuerpo y fortalece un vínculo basado en el buen trato."
   },
   {
     edad: "0-11m",
