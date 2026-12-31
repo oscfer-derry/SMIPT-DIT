@@ -49,28 +49,27 @@ function renderActividades(listaPersonalizada = null) {
 }
 
 function renderHitos() {
-  const data = HITOS[edadActual];
-  if (!data) return;
+  const etapas = HITOS[edadActual] || [];
+  if (etapas.length === 0) {
+    milestonesContainer.innerHTML = `<div class="milestone-card"><p>Aún no hay hitos cargados para esta edad.</p></div>`;
+    return;
+  }
 
-  const bloques = Object.keys(AREAS_LABEL).map(areaKey => {
-    const items = (data[areaKey] || []).map(i => `<li>${i}</li>`).join("");
-    return `
-      <div class="milestone-card">
-        <h3>${AREAS_LABEL[areaKey]}</h3>
-        <ul>${items}</ul>
-      </div>
-    `;
-  }).join("");
-
-  const alertasItems = (data.alertas || []).map(a => `<li>${a}</li>`).join("");
-  const alertaHTML = `
-    <div class="milestone-card alert-card">
-      <h3>¿Cuándo consultar? (Señales de alerta)</h3>
-      <ul>${alertasItems}</ul>
+  milestonesContainer.innerHTML = `
+    <div class="timeline">
+      ${etapas.map(bloque => `
+        <div class="timeline-item">
+          <div class="timeline-badge">${bloque.etapa}</div>
+          <div class="timeline-card">
+            ${bloque.intro ? `<p class="timeline-intro">${bloque.intro}</p>` : ""}
+            <ul>
+              ${bloque.items.map(i => `<li>${i}</li>`).join("")}
+            </ul>
+          </div>
+        </div>
+      `).join("")}
     </div>
   `;
-
-  milestonesContainer.innerHTML = bloques + alertaHTML;
 }
 
 // Eventos de edad
